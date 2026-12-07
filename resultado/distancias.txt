@@ -1,0 +1,9 @@
+balanca.jpeg: 0.54 m
+caixa.jpeg: 1.47 m
+cebola.jpeg: 0.87 m
+durex.jpeg: 0.47 m
+garrafa.jpeg: 0.73 m
+microfone.jpeg: 0.91 m
+palnta.jpeg: 1.38 m
+vasos.jpeg: 0.57 m
+xicara.jpeg: 0.49 m
