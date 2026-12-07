@@ -1,0 +1,7 @@
+.venv/
+.venv_antigo/
+__pycache__/
+checkpoints/
+*.pth
+*.npy
+Depth-Anything-V2/
