@@ -1,10 +1,10 @@
 # Estimativa-de-Profundidade-Metrica-em-Imagens-Utilizando-o-Modelo-Depth-Anything-V2-Metric
 
-**Autora:**Camilly da Silva Lamon Sodré
-**Instituição:**Centro Universitário de Volta Redonda UniFOA
+# **Autora:** Camilly da Silva Lamon Sodré
+# **Instituição:** Centro Universitário de Volta Redonda UniFOA
 
 # OBJETIVO
-Este repositório abriga um estudo em Phyton que visa utilizar o modelo Depht Anythig V2 para medir a distância entre a lente de uma câmera e o objeto fotografado.
+Este repositório abriga um estudo em Phyton que visa utilizar o modelo Depth Anythig V2 para medir a distância entre a lente de uma câmera e o objeto fotografado.
 
 # Metodologia:
 É utilizado o script oficial run.py sem alterações que processa as imagens e cria o arquivo .npy com a profundidade em metros de cada pixel e uma imagem com o mapa colorido e o script distancia.py abre cada foto, o usuário clica no objeto que quer medir, e o script lê o .npy correspondente e imprime nome da foto: distância em metros.
@@ -19,7 +19,7 @@ Este repositório abriga um estudo em Phyton que visa utilizar o modelo Depht An
 - Memória RAM: 32GB
 - GPU: RX 7600
 - Python: 3.14.7
-- Depht Anything V2: Large
+- Depth Anything V2: Large
 
 ## Preparando o ambiente 1
 
