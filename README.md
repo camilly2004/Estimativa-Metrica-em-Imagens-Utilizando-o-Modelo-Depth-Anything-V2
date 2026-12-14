@@ -1,7 +1,7 @@
 # Estimativa-de-Profundidade-Metrica-em-Imagens-Utilizando-o-Modelo-Depth-Anything-V2-Metric
 
-# **Autora:** Camilly da Silva Lamon Sodré
-# **Instituição:** Centro Universitário de Volta Redonda UniFOA
+**Autora:** Camilly da Silva Lamon Sodré
+**Instituição:** Centro Universitário de Volta Redonda UniFOA
 
 # OBJETIVO
 Este repositório abriga um estudo em Phyton que visa utilizar o modelo Depth Anythig V2 para medir a distância entre a lente de uma câmera e o objeto fotografado.
